@@ -73,24 +73,3 @@ Frontend disponible sur:
 
 Le frontend appelle l'API sur `http://localhost:8080` (voir `front/fronte/api.js`).
 
-## Workflow Git recommande
-
-Depuis la racine du repo:
-
-```powershell
-git status
-git add README.md front prefacture logo
-git status
-git commit -m "docs: add project README and update cement prefacture app"
-git push origin master
-```
-
-## Notes importantes avant push
-
-- Ne pas commiter de secrets reels (API keys, mots de passe).
-- Eviter de commiter `prefacture/target/` (deja ignore).
-- Verifier les suppressions involontaires avec `git status` avant `git commit`.
-
-## Licence
-
-Usage interne projet ciment (a adapter selon votre politique).
